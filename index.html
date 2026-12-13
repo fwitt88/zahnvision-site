@@ -16,7 +16,11 @@
 <meta property="og:url" content="https://zahnvision.com/">
 <meta property="og:site_name" content="Zahnvision">
 <meta property="og:locale" content="es_CL">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://zahnvision.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zahnvision.com/assets/og-image.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,6 +44,7 @@
       "@type": "SoftwareApplication",
       "name": "Zahnvision",
       "url": "https://zahnvision.com/",
+      "image": "https://zahnvision.com/assets/zahnvision-logo.png",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
       "description": "Software de gestión y control de costos para clínicas dentales: costo real por tratamiento, inventario, facturación y reportes.",
@@ -64,11 +69,11 @@
   header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
   header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--primary);font-weight:700;font-size:20px;letter-spacing:.2px}
-  .brand img{width:30px;height:30px}
+  .brand img{height:36px;width:auto;display:block}
   nav a{color:var(--muted);text-decoration:none;margin-left:24px;font-size:15px}
   nav a:hover{color:var(--primary)}
   nav .btn{margin-left:24px}
-  .btn{display:inline-block;background:var(--primary);color:var(--white);text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px}
+  .btn{display:inline-block;white-space:nowrap;background:var(--primary);color:var(--white);text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px}
   .btn:hover{background:#0b3c49}
   .btn-ghost{background:transparent;color:var(--primary);border:1px solid var(--border)}
   .btn-ghost:hover{background:var(--white)}
@@ -105,6 +110,8 @@
   footer a{color:var(--muted)}
   @media (max-width:760px){
     nav a:not(.btn){display:none}
+    nav .btn{padding:10px 14px;font-size:14px;margin-left:12px}
+    .brand img{height:30px}
     .two{grid-template-columns:1fr}
     .hero{padding-top:60px;padding-bottom:48px}
     section{padding:56px 0}
@@ -115,7 +122,7 @@
 
 <header>
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/favicon.svg" alt="" width="30" height="30">Zahnvision</a>
+    <a class="brand" href="/"><img src="/assets/zahnvision-logo.png" alt="Zahnvision" width="187" height="36"></a>
     <nav>
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#funciones">Funciones</a>
